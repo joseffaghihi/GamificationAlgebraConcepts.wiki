@@ -33,7 +33,7 @@ Provide as much details as possible to describe the feature request, bug, or a c
 
 # Example Submission
 ## Topic
-<code>[MMM:Ship]Crash: Segfault</code>
+<code>[MMM:Ship]Crash: Minion Spawners causes Segfault</code>
 
 ## Body
 When the game starts, the minion spawner causes a segfault.
