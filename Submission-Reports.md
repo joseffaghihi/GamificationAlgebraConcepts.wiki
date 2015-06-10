@@ -14,6 +14,7 @@ When creating a new issue, the topic must follow this format:
 <ul><li>Is the level (or scene) where the issue occurs or feature should be implemented</li></ul></li>
 
 <li><b>Type</b>
+<ul><li><i>NOTE: If using labels (<u>recommended</u>), the report will not need a 'Type' in the subject title.  The label will be treated as the type of the report automatically.</i></li></ul>
 <ul><li>The type of report being issued.  Below is a list of frequent types:</li>
 <ul>
 <li>Feature</li>
